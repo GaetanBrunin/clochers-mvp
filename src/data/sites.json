@@ -131,6 +131,22 @@
           "hint": "Une abbaye cistercienne toute proche, au sud de Cambrai, que tu peux aussi visiter dans l’app.",
           "explanation": "Il provient de l'ancienne abbaye cistercienne de Vaucelles, à Les Rues-des-Vignes."
         }
+      },
+      {
+        "id": "item-4",
+        "title": "Représentation des Saints",
+        "description": "Chaque église possède son lot de statues, de vitraux ou de peintures représentant les Saints.",
+        "question": {
+          "type": "text",
+          "label": "Quels Saints as-tu repéré ? (ex : Saint Martin)",
+          "answers": [
+            "Saint Elisabeth",
+            "Vierge Marie",
+            "Saint Géry",
+            "Saint Aubert"
+          ],
+          "hint": "Longe les murs de l'église, tu en trouveras surement !"
+        }
       }
     ]
   },
