@@ -963,12 +963,18 @@
     "address": "",
     "latitude": 50.169826,
     "longitude": 3.239127,
-    "coverImage": "photos/porte-saint-ladre.jpg",
+    "coverImage": "photos/pb-cam-p2-porte-saint-ladre-01.jpg",
     "shortDescription": "Vestige des anciennes fortifications de Cambrai, la porte Saint-Ladre témoigne encore aujourd’hui du passé défensif de la ville. Édifiée au début XVe siècle, elle est inscrite au titre des Monuments historiques depuis le 12 janvier 1931.",
     "tags": [
       "fortification",
       "moyen-âge",
       "porte"
+    ],
+    "gallery": [
+      "photos/porte-saint-ladre-de-dos-gravure.jpg",
+      "photos/porte-saint-ladre-de-face-gravure.png",
+      "photos/porte-saint-ladre-se-revele.jpg",
+      "photos/porte-saint-ladre-sortie-de-terre.jpg"
     ]
   }
 ]
