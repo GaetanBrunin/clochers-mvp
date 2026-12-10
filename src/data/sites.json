@@ -976,5 +976,20 @@
       "photos/porte-saint-ladre-se-revele.jpg",
       "photos/porte-saint-ladre-sortie-de-terre.jpg"
     ]
+  },
+  {
+    "id": "porte-saint-georges",
+    "name": "Porte Saint-Georges",
+    "category": "autre",
+    "city": "Cambrai",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "coverImage": "photos/porte-saint-georges-gravure.jpg",
+    "shortDescription": "Porte médiéval, puis bastion et enfin de nouveau porte.",
+    "tags": [],
+    "gallery": [
+      "photos/porte-saint-georges-sur-carte.jpg"
+    ]
   }
 ]
