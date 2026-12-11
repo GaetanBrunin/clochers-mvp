@@ -986,10 +986,12 @@
     "latitude": null,
     "longitude": null,
     "coverImage": "photos/porte-saint-georges-gravure.jpg",
-    "shortDescription": "Porte médiéval, puis bastion et enfin de nouveau porte.",
+    "shortDescription": "Porte médiéval, puis bastion et enfin de nouveau porte au XIXe.",
     "tags": [],
     "gallery": [
-      "photos/porte-saint-georges-sur-carte.jpg"
+      "photos/porte-saint-georges-sur-carte.jpg",
+      "photos/bastion-saint-georges.jpg",
+      "photos/porte-saint-georges-xixe.jpg"
     ]
   }
 ]
