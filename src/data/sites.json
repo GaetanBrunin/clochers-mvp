@@ -1005,5 +1005,17 @@
     "coverImage": "",
     "shortDescription": "",
     "tags": []
+  },
+  {
+    "id": "eglise-saint-louis",
+    "name": "Église Saint-Louis",
+    "category": "eglise",
+    "city": "Cambrai",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "coverImage": "",
+    "shortDescription": "",
+    "tags": []
   }
 ]
