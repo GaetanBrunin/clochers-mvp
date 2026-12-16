@@ -1029,5 +1029,46 @@
     "coverImage": "",
     "shortDescription": "Anciennement une chapelle détruite à la Révolution.",
     "tags": []
+  },
+  {
+    "id": "eglise-saint-pierre",
+    "name": "Église Saint-Pierre",
+    "category": "eglise",
+    "city": "Escaudœuvres",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "coverImage": "",
+    "shortDescription": "",
+    "tags": [],
+    "openingStatus": "regular",
+    "hours": {
+      "mon": [
+        "8:00-18:00"
+      ],
+      "tue": [
+        "8:00-18:00"
+      ],
+      "wed": [
+        "8:00-18:00"
+      ],
+      "thu": [
+        "8:00-18:00"
+      ],
+      "fri": [
+        "8:00-18:00"
+      ],
+      "sat": [
+        "8:00-18:00"
+      ]
+    },
+    "openingNotes": "Sauf le dimanche e les jours fériés de 8 à 12 heures",
+    "massTimes": [
+      {
+        "day": "sat",
+        "time": "18:30",
+        "label": "Messe anticipée"
+      }
+    ]
   }
 ]
