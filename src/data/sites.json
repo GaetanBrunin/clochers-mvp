@@ -993,5 +993,17 @@
       "photos/bastion-saint-georges.jpg",
       "photos/porte-saint-georges-xixe.jpg"
     ]
+  },
+  {
+    "id": "eglise-de-l-immaculee-conception",
+    "name": "Église de l'Immaculée-Conception",
+    "category": "eglise",
+    "city": "Cambrai",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "coverImage": "",
+    "shortDescription": "",
+    "tags": []
   }
 ]
