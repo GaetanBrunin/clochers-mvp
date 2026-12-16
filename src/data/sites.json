@@ -1017,5 +1017,17 @@
     "coverImage": "",
     "shortDescription": "",
     "tags": []
+  },
+  {
+    "id": "eglise-saint-druon",
+    "name": "Église Saint-Druon",
+    "category": "eglise",
+    "city": "",
+    "address": "",
+    "latitude": 50.1754,
+    "longitude": 3.2362,
+    "coverImage": "",
+    "shortDescription": "Anciennement une chapelle détruite à la Révolution.",
+    "tags": []
   }
 ]
