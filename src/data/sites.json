@@ -1070,5 +1070,28 @@
         "label": "Messe anticipée"
       }
     ]
+  },
+  {
+    "id": "eglise-saint-remi",
+    "name": "Église Saint-Rémi",
+    "category": "eglise",
+    "city": "Neuville Saint-Rémy",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "coverImage": "",
+    "shortDescription": "",
+    "tags": [],
+    "massTimes": [
+      {
+        "day": "wed",
+        "time": "9:30"
+      },
+      {
+        "day": "sun",
+        "time": "11:00"
+      }
+    ],
+    "openingStatus": "regular"
   }
 ]
