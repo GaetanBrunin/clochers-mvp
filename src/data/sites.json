@@ -1134,12 +1134,35 @@
     "name": "Église Saint-Roch",
     "category": "eglise",
     "city": "Cambrai",
-    "address": "",
-    "latitude": 50.1754,
-    "longitude": 3.2362,
+    "address": "All. Saint-Roch",
+    "latitude": 50.185713,
+    "longitude": 3.243035,
     "coverImage": "",
     "shortDescription": "",
-    "tags": []
+    "tags": [
+      "Église de quartier",
+      "XXe siècle",
+      "Moderne",
+      "Campanile ajouré"
+    ],
+    "openingStatus": "closed",
+    "massTimes": [
+      {
+        "day": "sun",
+        "time": "11:00",
+        "label": "1er dimanche/mois"
+      },
+      {
+        "day": "sun",
+        "time": "11:00",
+        "label": "3ème dimanche/mois"
+      }
+    ],
+    "access": {
+      "pmr": true,
+      "parking": true,
+      "publicTransport": true
+    }
   },
   {
     "id": "eglise-saint-joseph",
