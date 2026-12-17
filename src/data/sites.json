@@ -999,12 +999,25 @@
     "name": "Église de l'Immaculée-Conception",
     "category": "eglise",
     "city": "Cambrai",
-    "address": "",
-    "latitude": null,
-    "longitude": null,
+    "address": "Av. Victor Hugo",
+    "latitude": 50.176483,
+    "longitude": 3.25287,
     "coverImage": "",
     "shortDescription": "",
-    "tags": []
+    "tags": [
+      "Église de quartier",
+      "XIXe siècle",
+      "Néo-roman",
+      "Clocher-porche"
+    ],
+    "openingStatus": "closed",
+    "massTimes": [
+      {
+        "day": "sun",
+        "time": "9:30",
+        "label": "4ème dimanche/mois"
+      }
+    ]
   },
   {
     "id": "eglise-saint-louis",
