@@ -1100,15 +1100,33 @@
     }
   },
   {
-    "id": "ancienne-cathedrale-notre-dame",
-    "name": "Ancienne Cathédrale Notre-Dame",
-    "category": "cathedrale",
+    "id": "eglise-saint-louis-2",
+    "name": "Église Saint-Louis",
+    "category": "eglise",
     "city": "Cambrai",
-    "address": "Pl. François de Fénelon",
-    "latitude": 50.1754,
-    "longitude": 3.2362,
+    "address": "Av. Jules Ferry",
+    "latitude": 50.169538,
+    "longitude": 3.245651,
     "coverImage": "",
     "shortDescription": "",
-    "tags": []
+    "tags": [
+      "Église de quartier",
+      "XXe siècle",
+      "Moderne",
+      "Clocher-tour"
+    ],
+    "openingStatus": "closed",
+    "massTimes": [
+      {
+        "day": "sun",
+        "time": "9:30",
+        "label": "2ème dimanche/mois"
+      },
+      {
+        "day": "sat",
+        "time": "18:30",
+        "label": "5ème samedi/mois"
+      }
+    ]
   }
 ]
