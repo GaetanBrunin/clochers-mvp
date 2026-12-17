@@ -1024,12 +1024,45 @@
     "name": "Église Saint-Louis",
     "category": "eglise",
     "city": "Cambrai",
-    "address": "",
-    "latitude": null,
-    "longitude": null,
+    "address": "Rue Gauthier",
+    "latitude": 50.160803,
+    "longitude": 3.258276,
     "coverImage": "",
     "shortDescription": "",
-    "tags": []
+    "tags": [
+      "Église de quartier",
+      "XXe siècle",
+      "Moderne",
+      "Campanile ajouré"
+    ],
+    "openingStatus": "free_access",
+    "hours": {
+      "wed": [
+        "9:30-11:30"
+      ]
+    },
+    "massTimes": [
+      {
+        "day": "sat",
+        "time": "17:00",
+        "label": "2ème samedi/mois"
+      },
+      {
+        "day": "sat",
+        "time": "17:00",
+        "label": "4ème samedi/mois"
+      },
+      {
+        "day": "wed",
+        "time": "10:00",
+        "label": "1er mercredi/mois"
+      }
+    ],
+    "access": {
+      "pmr": true,
+      "parking": true,
+      "publicTransport": true
+    }
   },
   {
     "id": "eglise-saint-druon",
