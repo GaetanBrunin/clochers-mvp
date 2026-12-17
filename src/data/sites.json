@@ -1146,11 +1146,29 @@
     "name": "Église Saint-Joseph",
     "category": "eglise",
     "city": "Cambrai",
-    "address": "",
-    "latitude": 50.1754,
-    "longitude": 3.2362,
+    "address": "Rte d'Arras",
+    "latitude": 50.178249,
+    "longitude": 3.214683,
     "coverImage": "",
     "shortDescription": "",
-    "tags": []
+    "tags": [
+      "Église de quartier",
+      "XIXe siècle",
+      "Néo-roman",
+      "Clocher-porche"
+    ],
+    "openingStatus": "free_access",
+    "hours": {
+      "mon": [
+        "8:00-12:00"
+      ]
+    },
+    "massTimes": [
+      {
+        "day": "sun",
+        "time": "9:30",
+        "label": "1er dimanche/mois"
+      }
+    ]
   }
 ]
