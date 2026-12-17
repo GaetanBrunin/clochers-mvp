@@ -5,8 +5,8 @@
     "category": "eglise",
     "city": "Cambrai",
     "address": "Place Saint-Géry, 59400 Cambrai",
-    "latitude": 50.176557,
-    "longitude": 3.230393,
+    "latitude": 50.176575,
+    "longitude": 3.230474,
     "coverImage": "photos/img-6348.jpg",
     "gallery": [
       "",
@@ -1022,84 +1022,12 @@
     "id": "eglise-saint-druon",
     "name": "Église Saint-Druon",
     "category": "eglise",
-    "city": "",
+    "city": "Cambrai",
     "address": "",
     "latitude": 50.1754,
     "longitude": 3.2362,
     "coverImage": "",
     "shortDescription": "Anciennement une chapelle détruite à la Révolution.",
     "tags": []
-  },
-  {
-    "id": "eglise-saint-pierre",
-    "name": "Église Saint-Pierre",
-    "category": "eglise",
-    "city": "Escaudœuvres",
-    "address": "",
-    "latitude": null,
-    "longitude": null,
-    "coverImage": "",
-    "shortDescription": "",
-    "tags": [],
-    "openingStatus": "regular",
-    "hours": {
-      "mon": [
-        "8:00-18:00"
-      ],
-      "tue": [
-        "8:00-18:00"
-      ],
-      "wed": [
-        "8:00-18:00"
-      ],
-      "thu": [
-        "8:00-18:00"
-      ],
-      "fri": [
-        "8:00-18:00"
-      ],
-      "sat": [
-        "8:00-18:00"
-      ]
-    },
-    "openingNotes": "Sauf le dimanche e les jours fériés de 8 à 12 heures",
-    "massTimes": [
-      {
-        "day": "sat",
-        "time": "18:30",
-        "label": "Messe anticipée"
-      }
-    ]
-  },
-  {
-    "id": "eglise-saint-remi",
-    "name": "Église Saint-Rémi",
-    "category": "eglise",
-    "city": "Neuville Saint-Rémy",
-    "address": "",
-    "latitude": null,
-    "longitude": null,
-    "coverImage": "",
-    "shortDescription": "",
-    "tags": [],
-    "massTimes": [
-      {
-        "day": "wed",
-        "time": "9:30"
-      },
-      {
-        "day": "sun",
-        "time": "11:00"
-      }
-    ],
-    "openingStatus": "regular",
-    "hours": {
-      "tue": [
-        "10:00-11:00"
-      ],
-      "fri": [
-        "10:00-11:00"
-      ]
-    }
   }
 ]
