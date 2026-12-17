@@ -1128,5 +1128,17 @@
         "label": "5ème samedi/mois"
       }
     ]
+  },
+  {
+    "id": "eglise-saint-roch",
+    "name": "Église Saint-Roch",
+    "category": "eglise",
+    "city": "",
+    "address": "",
+    "latitude": 50.1754,
+    "longitude": 3.2362,
+    "coverImage": "",
+    "shortDescription": "",
+    "tags": []
   }
 ]
