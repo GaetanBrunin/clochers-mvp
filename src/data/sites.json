@@ -1140,5 +1140,17 @@
     "coverImage": "",
     "shortDescription": "",
     "tags": []
+  },
+  {
+    "id": "eglise-saint-joseph",
+    "name": "Église Saint-Joseph",
+    "category": "eglise",
+    "city": "Cambrai",
+    "address": "",
+    "latitude": 50.1754,
+    "longitude": 3.2362,
+    "coverImage": "",
+    "shortDescription": "",
+    "tags": []
   }
 ]
